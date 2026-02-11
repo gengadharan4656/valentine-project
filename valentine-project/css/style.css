@@ -1,0 +1,124 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    height:100vh;
+    overflow:hidden;
+    background:linear-gradient(135deg,#ffc0cb,#ff1493);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    text-align:center;
+}
+
+/* Premium Glass Container */
+.container{
+    background:rgba(255,255,255,0.15);
+    padding:40px;
+    border-radius:25px;
+    backdrop-filter:blur(20px);
+    box-shadow:0 0 40px rgba(255,20,147,0.5);
+}
+
+.btn-group{
+    margin-top:25px;
+}
+
+button{
+    padding:12px 30px;
+    margin:10px;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+    font-size:16px;
+    transition:0.3s;
+}
+
+#yesBtn{
+    background:white;
+    color:#ff1493;
+}
+
+#noBtn{
+    background:#ff4d88;
+    color:white;
+    position:relative;
+}
+
+/* Page2 */
+.page2{
+    display:none;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    width:100%;
+    height:100vh;
+    padding:20px;
+    overflow:auto;
+}
+
+.photos{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+    margin-top:30px;
+}
+
+.card{
+    background:rgba(255,255,255,0.2);
+    padding:10px;
+    border-radius:20px;
+    width:250px;
+}
+
+.card img{
+    width:100%;
+    border-radius:20px;
+}
+
+/* Countdown */
+#countdown{
+    margin-top:15px;
+    font-size:20px;
+}
+
+/* Natural Sparkle */
+.stars{
+    position:fixed;
+    width:100%;
+    height:100%;
+    background:transparent;
+    overflow:hidden;
+    z-index:-1;
+}
+
+.stars::after{
+    content:"";
+    position:absolute;
+    width:200%;
+    height:200%;
+    background-image:
+    radial-gradient(white 1px, transparent 1px);
+    background-size:50px 50px;
+    animation: sparkle 60s linear infinite;
+    opacity:0.4;
+}
+
+@keyframes sparkle{
+    from{transform:translate(0,0);}
+    to{transform:translate(-50px,-50px);}
+}
+
+
+/* Responsive */
+@media(max-width:600px){
+    .photos{
+        flex-direction:column;
+    }
+}
